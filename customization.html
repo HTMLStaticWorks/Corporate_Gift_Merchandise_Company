@@ -1,21 +1,25 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" dir="ltr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Customization | GiftHub Corporate Gifting</title>
-  <meta name="description" content="Learn about our bespoke branding options, minimum order quantities, and seamless production process.">
+  <meta name="description"
+    content="Learn about our bespoke branding options, minimum order quantities, and seamless production process.">
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 </head>
+
 <body>
 
   <!-- Header -->
   <header class="header">
     <div class="container nav">
       <a href="index.html" class="logo">
-        <i class="ph-fill ph-gift"></i> GiftHub
+        <img src="assets/images/gifthub-logo-final.svg" alt="GiftHub" class="logo-img">
       </a>
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Home</a>
@@ -41,7 +45,7 @@
   <div class="drawer-overlay"></div>
   <div class="nav-drawer">
     <div class="drawer-header">
-      <a href="index.html" class="logo"><i class="ph-fill ph-gift"></i> GiftHub</a>
+      <a href="index.html" class="logo"><img src="assets/images/gifthub-logo-final.svg" alt="GiftHub" class="logo-img"></a>
       <button class="drawer-close"><i class="ph ph-x"></i></button>
     </div>
     <nav class="drawer-links">
@@ -63,27 +67,40 @@
   </div>
 
   <main style="padding-top: var(--nav-height);">
-    <section class="section container animate-on-scroll">
-      <div style="text-align: center; max-width: 800px; margin: 0 auto; margin-bottom: var(--space-8);">
-        <span class="eyebrow eyebrow-pill"><i class="ph-fill ph-palette"></i> Customization</span>
-        <h1>Bespoke Branding Options</h1>
-        <p class="lead">Your brand is your most valuable asset. We ensure it's represented perfectly on every item, box, and ribbon.</p>
+    <!-- Page Header -->
+    <section class="section hero-floats"
+      style="background-color: var(--color-surface); padding-block: var(--space-12);">
+      <div class="float-layer" aria-hidden="true">
+        <i class="ph ph-palette"></i>
+        <i class="ph ph-pen-nib"></i>
+        <i class="ph ph-scissors"></i>
+        <i class="ph ph-drop"></i>
+        <i class="ph ph-package"></i>
+        <i class="ph ph-stamp"></i>
       </div>
+      <div class="container animate-on-scroll">
+        <h1 style="text-align: center; margin-bottom: var(--space-3);">Bespoke Branding Options</h1>
+        <p class="lead" style="text-align: center; max-width: 600px; margin: 0 auto;">Your brand is your most valuable
+          asset. We ensure it's represented perfectly on every item, box, and ribbon.</p>
+      </div>
+    </section>
 
+    <section class="section container animate-on-scroll">
       <div class="grid grid-2" style="align-items: center; gap: var(--space-8);">
         <div>
-          <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800" alt="Embossing machine" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+          <img src="assets/images/technique-embossing-machine.jpg" alt="Embossing machine"
+            style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
         </div>
-        <div>
+        <div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
           <span class="eyebrow">Techniques</span>
           <h2 style="margin-bottom: var(--space-4);">Application Methods</h2>
-          <ul style="display: flex; flex-direction: column; gap: var(--space-4);">
+          <ul class="techniques-list">
             <li>
-              <h4><i class="ph ph-pen-nib"></i> Blind Embossing & Debossing</h4>
+              <h4><i class="ph ph-pen-nib"></i> Blind Embossing &amp; Debossing</h4>
               <p class="caption">Perfect for leather goods, notebooks, and premium packaging. Subtle and elegant.</p>
             </li>
             <li>
-              <h4><i class="ph ph-drop"></i> UV & Screen Printing</h4>
+              <h4><i class="ph ph-drop"></i> UV &amp; Screen Printing</h4>
               <p class="caption">Vibrant, Pantone-matched colors for tech accessories and drinkware.</p>
             </li>
             <li>
@@ -102,46 +119,56 @@
     <!-- Interactive: Live Branding Configurator -->
     <section class="section container">
       <div style="text-align: center;" class="animate-on-scroll">
-        <span class="eyebrow">Interactive</span>
+        <span class="eyebrow">Brand Preview</span>
       </div>
       <h2 class="section-heading animate-on-scroll">Preview Your Branding, Live</h2>
-      <p class="section-subtext animate-on-scroll delay-1">Pick a product, a finish, and a logo placement — the mockup updates instantly so you can see the combination before you brief us.</p>
+      <p class="section-subtext animate-on-scroll delay-1">Pick a product, a finish, and a logo placement â€” the mockup
+        updates instantly so you can see the combination before you brief us.</p>
 
       <div class="interactive configurator animate-on-scroll delay-2" data-configurator>
         <div class="config-stage">
           <div class="config-product">
-            <img data-stage-img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&q=80&w=900" alt="Apparel with custom branding preview">
-            <span class="config-mark" data-finish="emboss" data-position="center"><i class="ph-fill ph-gift"></i> GiftHub</span>
+            <img data-stage-img src="assets/images/config-apparel.jpg" alt="Apparel with custom branding preview">
+            <span class="config-mark" data-finish="print" data-position="center"><i class="ph-fill ph-gift"></i>
+              GiftHub</span>
           </div>
         </div>
 
         <div class="config-panel">
           <div>
-            <div class="control-label"><span>01 — Product</span></div>
+            <div class="control-label"><span>01 â€” Product</span></div>
             <div class="chip-row" data-group="item" role="group" aria-label="Product">
-              <button type="button" class="chip active" aria-pressed="true" data-label="Apparel" data-moq="50 units" data-img="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&q=80&w=900"><i class="ph ph-t-shirt"></i> Apparel</button>
-              <button type="button" class="chip" aria-pressed="false" data-label="Notebook" data-moq="100 units" data-img="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&q=80&w=900"><i class="ph ph-notebook"></i> Notebook</button>
-              <button type="button" class="chip" aria-pressed="false" data-label="Drinkware" data-moq="50 units" data-img="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&q=80&w=900"><i class="ph ph-coffee"></i> Drinkware</button>
-              <button type="button" class="chip" aria-pressed="false" data-label="Gift Box" data-moq="25 units" data-img="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&q=80&w=900"><i class="ph ph-package"></i> Gift Box</button>
+              <button type="button" class="chip active" aria-pressed="true" data-label="Apparel" data-moq="50 units"
+                data-img="assets/images/config-apparel.jpg"><i class="ph ph-t-shirt"></i> Apparel</button>
+              <button type="button" class="chip" aria-pressed="false" data-label="Notebook" data-moq="100 units"
+                data-img="assets/images/config-notebook.jpg"><i class="ph ph-notebook"></i> Notebook</button>
+              <button type="button" class="chip" aria-pressed="false" data-label="Drinkware" data-moq="50 units"
+                data-img="assets/images/config-drinkware.jpg"><i class="ph ph-coffee"></i> Drinkware</button>
+              <button type="button" class="chip" aria-pressed="false" data-label="Gift Box" data-moq="25 units"
+                data-img="assets/images/config-giftbox.jpg"><i class="ph ph-package"></i> Gift Box</button>
             </div>
           </div>
 
           <div>
-            <div class="control-label"><span>02 — Finish</span></div>
+            <div class="control-label"><span>02 â€” Finish</span></div>
             <div class="chip-row" data-group="finish" role="group" aria-label="Finish">
-              <button type="button" class="chip active" aria-pressed="true" data-finish="emboss" data-label="Blind Deboss"><i class="ph ph-pen-nib"></i> Blind Deboss</button>
-              <button type="button" class="chip" aria-pressed="false" data-finish="print" data-label="UV Print"><i class="ph ph-drop"></i> UV Print</button>
-              <button type="button" class="chip" aria-pressed="false" data-finish="foil" data-label="Gold Foil"><i class="ph ph-sparkle"></i> Gold Foil</button>
-              <button type="button" class="chip" aria-pressed="false" data-finish="stitch" data-label="Embroidery"><i class="ph ph-scissors"></i> Embroidery</button>
+              <button type="button" class="chip active" aria-pressed="true" data-finish="print" data-label="UV Print"><i
+                  class="ph ph-drop"></i> UV Print</button>
+              <button type="button" class="chip" aria-pressed="false" data-finish="foil" data-label="Gold Foil"><i
+                  class="ph ph-sparkle"></i> Gold Foil</button>
+              <button type="button" class="chip" aria-pressed="false" data-finish="stitch" data-label="Embroidery"><i
+                  class="ph ph-scissors"></i> Embroidery</button>
             </div>
           </div>
 
           <div>
-            <div class="control-label"><span>03 — Logo Placement</span></div>
+            <div class="control-label"><span>03 â€” Logo Placement</span></div>
             <div class="chip-row" data-group="position" role="group" aria-label="Logo placement">
-              <button type="button" class="chip active" aria-pressed="true" data-position="center"><i class="ph ph-align-center-horizontal"></i> Centered</button>
-              <button type="button" class="chip" aria-pressed="false" data-position="left"><i class="ph ph-align-left"></i> Left Chest</button>
-              <button type="button" class="chip" aria-pressed="false" data-position="corner"><i class="ph ph-corners-out"></i> Lower Corner</button>
+              <button type="button" class="chip active" aria-pressed="true" data-position="center"><i
+                  class="ph ph-align-center-horizontal"></i> Centered</button>
+              <!-- "Custom" is a talk-to-us option: it highlights but leaves the preview as-is -->
+              <button type="button" class="chip" aria-pressed="false" data-position="center"><i
+                  class="ph ph-sliders-horizontal"></i> Custom</button>
             </div>
           </div>
 
@@ -160,33 +187,41 @@
             </div>
           </div>
 
-          <a href="contact.html" class="btn btn-primary btn-full">Send This Spec To Our Team <i class="ph ph-arrow-right"></i></a>
+          <a href="contact.html" class="btn btn-primary btn-full">Send This To Our Team</a>
         </div>
       </div>
     </section>
 
-    <section class="section" style="background-color: var(--color-surface); border-block: 1px solid var(--color-border);">
+    <section class="section"
+      style="background-color: var(--color-surface); border-block: 1px solid var(--color-border);">
       <div class="container">
         <div style="text-align: center;" class="animate-on-scroll">
           <span class="eyebrow">Volumes</span>
         </div>
         <h2 class="section-heading animate-on-scroll">Minimum Order Quantities (MOQ)</h2>
-        <p class="section-subtext animate-on-scroll delay-1">Bulk production allows us to maintain strict quality control and offer competitive pricing.</p>
-        
+        <p class="section-subtext animate-on-scroll delay-1">Bulk production allows us to maintain strict quality
+          control and offer competitive pricing.</p>
+
         <div class="grid grid-3 animate-on-scroll delay-2">
-          <div class="card" style="align-items: flex-start; text-align: left;">
-            <h3>Apparel & Tech</h3>
-            <div style="font-size: 2.5rem; font-weight: var(--weight-h2); color: var(--color-accent); margin-block: var(--space-2);">50+</div>
+          <div class="card" style="align-items: center; text-align: center;">
+            <h3>Apparel &amp; Tech</h3>
+            <div
+              style="font-size: 2.5rem; font-weight: var(--weight-h2); color: var(--color-accent); margin-block: var(--space-2);">
+              50+</div>
             <p class="caption">Units required for custom embroidery or UV printing.</p>
           </div>
-          <div class="card" style="align-items: flex-start; text-align: left;">
-            <h3>Hampers & Kits</h3>
-            <div style="font-size: 2.5rem; font-weight: var(--weight-h2); color: var(--color-accent); margin-block: var(--space-2);">25+</div>
+          <div class="card" style="align-items: center; text-align: center;">
+            <h3>Hampers &amp; Kits</h3>
+            <div
+              style="font-size: 2.5rem; font-weight: var(--weight-h2); color: var(--color-accent); margin-block: var(--space-2);">
+              25+</div>
             <p class="caption">Custom boxes require a minimum of 25 assembled kits.</p>
           </div>
-          <div class="card" style="align-items: flex-start; text-align: left;">
+          <div class="card" style="align-items: center; text-align: center;">
             <h3>Stationery</h3>
-            <div style="font-size: 2.5rem; font-weight: var(--weight-h2); color: var(--color-accent); margin-block: var(--space-2);">100+</div>
+            <div
+              style="font-size: 2.5rem; font-weight: var(--weight-h2); color: var(--color-accent); margin-block: var(--space-2);">
+              100+</div>
             <p class="caption">Pens, notebooks, and folders due to setup costs.</p>
           </div>
         </div>
@@ -197,8 +232,10 @@
       <div class="panel-ink animate-on-scroll" style="padding: var(--space-12) var(--space-8); text-align: center;">
         <span class="eyebrow" style="color: var(--color-accent-strong);">Next Step</span>
         <h2 style="color: #fff; margin-bottom: var(--space-3);">Start Your Custom Project</h2>
-        <p class="lead" style="color: rgba(255,255,255,0.62); margin-bottom: var(--space-6); max-width: 620px; margin-inline: auto;">Our account managers will guide you from initial concept to digital proof to final delivery.</p>
-        <a href="contact.html" class="btn btn-light">Request a Quote <i class="ph ph-arrow-right"></i></a>
+        <p class="lead"
+          style="color: rgba(255,255,255,0.62); margin-bottom: var(--space-6); max-width: 620px; margin-inline: auto;">
+          Our account managers will guide you from initial concept to digital proof to final delivery.</p>
+        <a href="contact.html" class="btn btn-light">Request a Quote</a>
       </div>
     </section>
   </main>
@@ -208,14 +245,14 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <a href="index.html" class="logo" style="margin-bottom: var(--space-2);"><i class="ph-fill ph-gift"></i> GiftHub</a>
-          <p class="caption">Premium corporate gifting and branded merchandise designed to make a lasting impression at scale.</p>
+          <a href="index.html" class="logo" style="margin-bottom: var(--space-2);"><img src="assets/images/gifthub-logo-final.svg" alt="GiftHub" class="logo-img"></a>
+          <p class="caption">Premium corporate gifting and branded merchandise designed to make a lasting impression at
+            scale.</p>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
             <li><a href="our-work.html">Our Work</a></li>
-            <li><a href="blog.html">Blog</a></li>
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
@@ -243,4 +280,5 @@
 
   <script src="assets/js/main.js"></script>
 </body>
+
 </html>

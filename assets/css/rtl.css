@@ -87,9 +87,20 @@
 
 [dir="rtl"] .estimator-controls,
 [dir="rtl"] .estimator-summary,
-[dir="rtl"] .carousel,
 [dir="rtl"] .config-panel {
   text-align: right;
+}
+
+[dir="rtl"] .carousel {
+  text-align: center;
+}
+
+[dir="rtl"] .quote-author {
+  text-align: right;
+}
+
+[dir="rtl"] .carousel-arrow i {
+  transform: scaleX(-1);
 }
 
 [dir="rtl"] .config-stage {
@@ -116,4 +127,8 @@
     border-left: none;
     border-bottom: 1px solid var(--color-border);
   }
+}
+
+[dir="rtl"] .techniques-list li {
+  text-align: right;
 }

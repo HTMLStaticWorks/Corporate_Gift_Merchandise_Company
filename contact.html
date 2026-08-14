@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
@@ -8,6 +8,7 @@
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 </head>
 <body>
 
@@ -15,7 +16,7 @@
   <header class="header">
     <div class="container nav">
       <a href="index.html" class="logo">
-        <i class="ph-fill ph-gift"></i> GiftHub
+        <img src="assets/images/gifthub-logo-final.svg" alt="GiftHub" class="logo-img">
       </a>
       <nav class="nav-links">
         <a href="index.html" class="nav-link">Home</a>
@@ -42,7 +43,7 @@
   <div class="nav-drawer">
     <!-- Same drawer content -->
     <div class="drawer-header">
-      <a href="index.html" class="logo"><i class="ph-fill ph-gift"></i> GiftHub</a>
+      <a href="index.html" class="logo"><img src="assets/images/gifthub-logo-final.svg" alt="GiftHub" class="logo-img"></a>
       <button class="drawer-close"><i class="ph ph-x"></i></button>
     </div>
     <nav class="drawer-links">
@@ -60,14 +61,30 @@
   </div>
 
   <main style="padding-top: var(--nav-height);">
+    <!-- Page Header -->
+    <section class="section hero-floats"
+      style="background-color: var(--color-surface); padding-block: var(--space-12);">
+      <div class="float-layer" aria-hidden="true">
+        <i class="ph ph-envelope-simple"></i>
+        <i class="ph ph-chat-circle-dots"></i>
+        <i class="ph ph-paper-plane-tilt"></i>
+        <i class="ph ph-gift"></i>
+        <i class="ph ph-map-pin"></i>
+        <i class="ph ph-phone-call"></i>
+      </div>
+      <div class="container animate-on-scroll">
+        <h1 style="text-align: center; margin-bottom: var(--space-3);">Request a Bulk Quote</h1>
+        <p class="lead" style="text-align: center; max-width: 600px; margin: 0 auto;">Fill out the form below and an account manager will be in touch within 24 hours.</p>
+      </div>
+    </section>
+
     <section class="section container">
       <div class="grid grid-2" style="gap: var(--space-8);">
-        
+
         <!-- Contact Form (B2B specific) -->
         <div class="animate-on-scroll">
-          <h1 style="margin-bottom: var(--space-2);">Request a Bulk Quote</h1>
-          <p class="lead" style="margin-bottom: var(--space-6);">Fill out the form below and an account manager will be in touch within 24 hours.</p>
-          
+          <h3 style="margin-bottom: var(--space-4);">Project Details</h3>
+
           <!-- Formspree placeholder action -->
           <form action="https://formspree.io/f/placeholder" method="POST" id="contact-form" novalidate>
             <div class="grid grid-2" style="gap: var(--space-4); margin-bottom: var(--space-4);">
@@ -117,25 +134,25 @@
         </div>
 
         <!-- Contact Info & Map -->
-        <div class="animate-on-scroll delay-1" style="background-color: var(--color-surface); padding: var(--space-6); border-radius: var(--radius-global); border: 1px solid var(--color-border);">
+        <div class="animate-on-scroll delay-1" style="background-color: var(--color-surface); padding: var(--space-6); border-radius: var(--radius-global); border: 1px solid var(--color-border); display: flex; flex-direction: column; align-items: center; text-align: center;">
           <h3 style="margin-bottom: var(--space-4);">Contact Information</h3>
           
-          <ul style="display: flex; flex-direction: column; gap: var(--space-4); margin-bottom: var(--space-6);">
-            <li style="display: flex; gap: var(--space-3); align-items: flex-start;">
+          <ul style="display: flex; flex-direction: column; gap: var(--space-4); margin-bottom: var(--space-6); align-items: center; width: 100%; text-align: left;">
+            <li style="display: flex; gap: var(--space-3); align-items: flex-start; max-width: 290px; width: 100%;">
               <i class="ph-fill ph-map-pin" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 2px;"></i>
               <div>
                 <strong>Headquarters</strong>
                 <p class="caption">1200 Corporate Way, Suite 400<br>San Francisco, CA 94107</p>
               </div>
             </li>
-            <li style="display: flex; gap: var(--space-3); align-items: flex-start;">
+            <li style="display: flex; gap: var(--space-3); align-items: flex-start; max-width: 290px; width: 100%;">
               <i class="ph-fill ph-phone" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 2px;"></i>
               <div>
                 <strong>Phone</strong>
                 <p class="caption">+1 (800) 555-GIFT</p>
               </div>
             </li>
-            <li style="display: flex; gap: var(--space-3); align-items: flex-start;">
+            <li style="display: flex; gap: var(--space-3); align-items: flex-start; max-width: 290px; width: 100%;">
               <i class="ph-fill ph-envelope" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 2px;"></i>
               <div>
                 <strong>Email</strong>
@@ -144,11 +161,15 @@
             </li>
           </ul>
 
-          <!-- Google Maps Placeholder -->
-          <div style="width: 100%; height: 250px; background-color: var(--color-border); border-radius: var(--radius-global); display: flex; align-items: center; justify-content: center;">
-            <!-- Real implementation would use iframe here -->
-            <span class="caption" style="color: var(--color-text-muted);"><i class="ph ph-map" style="font-size: 2rem; display: block; margin: 0 auto 0.5rem;"></i> Map Placeholder</span>
+          <span style="font-size: var(--size-caption); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: var(--space-2); display: block;">Follow Us</span>
+          <div class="social-links-row" style="display: flex; justify-content: center; gap: var(--space-4); margin-bottom: var(--space-6); font-size: 1.5rem;">
+            <a href="#" class="social-icon" aria-label="LinkedIn" style="color: var(--color-text-muted); transition: color 0.3s var(--ease-out), transform 0.3s var(--ease-out); display: inline-flex;"><i class="ph-fill ph-linkedin-logo"></i></a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)" style="color: var(--color-text-muted); transition: color 0.3s var(--ease-out), transform 0.3s var(--ease-out); display: inline-flex;"><i class="ph-fill ph-x-logo"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram" style="color: var(--color-text-muted); transition: color 0.3s var(--ease-out), transform 0.3s var(--ease-out); display: inline-flex;"><i class="ph-fill ph-instagram-logo"></i></a>
           </div>
+ 
+          <!-- Google Maps Embed -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0982990506085!2d-122.39994648468205!3d37.78802997975765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085807d9f7b1c3f%3A0x64cf4e723528b9d!2s1200%20Corporate%20Way%2C%20San%20Francisco%2C%20CA%2094107!5e0!3m2!1sen!2sus!4v1691234567890!5m2!1sen!2sus" width="100%" height="250" style="border:0; border-radius: var(--radius-global); display: block;" allowfullscreen="" loading="lazy"></iframe>
         </div>
 
       </div>
@@ -160,14 +181,13 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <a href="index.html" class="logo" style="margin-bottom: var(--space-2);"><i class="ph-fill ph-gift"></i> GiftHub</a>
+          <a href="index.html" class="logo" style="margin-bottom: var(--space-2);"><img src="assets/images/gifthub-logo-final.svg" alt="GiftHub" class="logo-img"></a>
           <p class="caption">Premium corporate gifting and branded merchandise designed to make a lasting impression at scale.</p>
         </div>
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
             <li><a href="our-work.html">Our Work</a></li>
-            <li><a href="blog.html">Blog</a></li>
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>

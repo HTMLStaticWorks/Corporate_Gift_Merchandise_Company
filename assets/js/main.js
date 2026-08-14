@@ -82,13 +82,30 @@ document.addEventListener('DOMContentLoaded', () => {
   // RTL Toggle
   // ==========================================================================
   const rtlToggles = document.querySelectorAll('.rtl-toggle');
-  let isRTL = false;
+  // Direction persists across pages, so switching on login carries into register/dashboard
+  let isRTL = localStorage.getItem('dir') === 'rtl';
+  document.documentElement.setAttribute('dir', isRTL ? 'rtl' : 'ltr');
 
   rtlToggles.forEach(toggle => {
     toggle.addEventListener('click', () => {
       isRTL = !isRTL;
       document.documentElement.setAttribute('dir', isRTL ? 'rtl' : 'ltr');
-      // Update icon if needed, though it can remain the left-right arrow
+      localStorage.setItem('dir', isRTL ? 'rtl' : 'ltr');
+    });
+  });
+
+  // ==========================================================================
+  // Password Reveal Toggles
+  // ==========================================================================
+  document.querySelectorAll('.password-toggle').forEach(toggle => {
+    toggle.addEventListener('click', () => {
+      const input = toggle.parentElement.querySelector('input');
+      if (!input) return;
+
+      const reveal = input.type === 'password';
+      input.type = reveal ? 'text' : 'password';
+      toggle.querySelector('i').className = reveal ? 'ph ph-eye-slash' : 'ph ph-eye';
+      toggle.setAttribute('aria-label', reveal ? 'Hide password' : 'Show password');
     });
   });
 
@@ -123,8 +140,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (password && confirmPassword && password.value !== confirmPassword.value) {
         isValid = false;
         confirmPassword.classList.add('form-error');
-        const errMsg = confirmPassword.nextElementSibling;
-        if (errMsg && errMsg.classList.contains('error-message')) {
+        // The message sits after the field wrapper when the input has a reveal button
+        const group = confirmPassword.closest('.form-group') || form;
+        const errMsg = group.querySelector('.error-message');
+        if (errMsg) {
           errMsg.textContent = 'Passwords do not match';
         }
       }
@@ -330,4 +349,67 @@ document.addEventListener('DOMContentLoaded', () => {
     initChipGroup(positionGroup, render);
     render();
   }
+
+  // ==========================================================================
+  // Stats Counting Animation
+  // ==========================================================================
+  const counters = document.querySelectorAll('.hero-meta-value');
+  
+  counters.forEach(counter => {
+    const target = parseFloat(counter.getAttribute('data-target'));
+    const suffix = counter.getAttribute('data-suffix') || '';
+    const hasDecimal = counter.getAttribute('data-decimal') === 'true';
+    const duration = 2000; // 2 seconds
+    let startTime = null;
+
+    function animate(currentTime) {
+      if (!startTime) startTime = currentTime;
+      const progress = Math.min((currentTime - startTime) / duration, 1);
+      
+      let value = progress * target;
+      if (hasDecimal) {
+        counter.textContent = value.toFixed(1) + suffix;
+      } else {
+        counter.textContent = Math.floor(value) + suffix;
+      }
+      
+      if (progress < 1) {
+        requestAnimationFrame(animate);
+      } else {
+        if (hasDecimal) {
+          counter.textContent = target.toFixed(1) + suffix;
+        } else {
+          counter.textContent = target + suffix;
+        }
+      }
+    }
+    
+    // Trigger animation
+    requestAnimationFrame(animate);
+  });
+
+  // ==========================================================================
+  // Back to Top Button
+  // ==========================================================================
+  const backToTopBtn = document.createElement('button');
+  backToTopBtn.id = 'back-to-top';
+  backToTopBtn.className = 'back-to-top-btn';
+  backToTopBtn.setAttribute('aria-label', 'Back to Top');
+  backToTopBtn.innerHTML = '<i class="ph ph-arrow-up"></i>';
+  document.body.appendChild(backToTopBtn);
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.add('visible');
+    } else {
+      backToTopBtn.classList.remove('visible');
+    }
+  });
+
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
 });
