@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GiftHub | Corporate Gifting - Layout 2</title>
+  <meta name="description" content="GiftHub - Your reliable corporate partner for branded merchandise and bulk gifting at scale.">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <i class="ph-fill ph-gift"></i> GiftHub
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="home2.html" class="nav-link active">Home 2</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="customization.html" class="nav-link">Customization</a>
+        <a href="our-work.html" class="nav-link">Our Work</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="desktop-only-toggles">
+          <button class="icon-btn rtl-toggle" aria-label="Toggle RTL"><i class="ph ph-arrows-left-right"></i></button>
+          <button class="icon-btn theme-toggle" aria-label="Toggle Dark Mode"><i class="ph ph-moon"></i></button>
+        </div>
+        <a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1.5rem;">Login</a>
+        <button class="hamburger"><i class="ph ph-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay"></div>
+  <div class="nav-drawer">
+    <div class="drawer-header">
+      <a href="index.html" class="logo"><i class="ph-fill ph-gift"></i> GiftHub</a>
+      <button class="drawer-close"><i class="ph ph-x"></i></button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="home2.html" class="nav-link active">Home 2</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="customization.html" class="nav-link">Customization</a>
+      <a href="our-work.html" class="nav-link">Our Work</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+    </nav>
+    <div class="drawer-actions">
+      <div class="mobile-only-toggles">
+        <button class="icon-btn rtl-toggle" aria-label="Toggle RTL"><i class="ph ph-arrows-left-right"></i></button>
+        <button class="icon-btn theme-toggle" aria-label="Toggle Dark Mode"><i class="ph ph-moon"></i></button>
+      </div>
+      <a href="login.html" class="btn btn-primary btn-full">Login</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Alternate Hero (Split Layout) -->
+    <section class="section container" style="margin-top: var(--nav-height); padding-top: var(--space-8);">
+      <div class="grid grid-2" style="align-items: center;">
+        <div class="animate-on-scroll">
+          <span class="eyebrow eyebrow-pill"><i class="ph-fill ph-diamond"></i> Premium B2B Partner</span>
+          <h1 style="margin-top: var(--space-2); margin-bottom: var(--space-4);">Distinctive Gifts. Seamless Execution.</h1>
+          <p class="lead" style="margin-bottom: var(--space-6);">GiftHub provides high-volume, high-quality corporate gifting solutions designed for modern enterprises.</p>
+          <div style="display: flex; gap: var(--space-3); flex-wrap: wrap;">
+            <a href="contact.html" class="btn btn-primary">Start a Project</a>
+            <a href="our-work.html" class="btn btn-outline">See Our Work</a>
+          </div>
+        </div>
+        <div class="animate-on-scroll delay-1">
+          <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&q=80&w=1000" alt="Luxury corporate gifts" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo Bar -->
+    <section style="background-color: var(--color-surface); padding-block: var(--space-6); border-block: 1px solid var(--color-border);">
+      <div class="container animate-on-scroll">
+        <p class="caption" style="text-align: center; margin-bottom: var(--space-4);">TRUSTED BY FORWARD-THINKING BRANDS</p>
+        <div style="display: flex; justify-content: center; gap: var(--space-8); flex-wrap: wrap; opacity: 0.6; font-size: 2rem;">
+          <i class="ph ph-meta-logo"></i>
+          <i class="ph ph-google-logo"></i>
+          <i class="ph ph-amazon-logo"></i>
+          <i class="ph ph-stripe-logo"></i>
+          <i class="ph ph-figma-logo"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Work led first (Home 2 requirement) -->
+    <section class="section container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: var(--space-8);" class="animate-on-scroll">
+        <div>
+          <span class="eyebrow">Portfolio</span>
+          <h2>Featured Case Studies</h2>
+          <p class="lead">Impactful corporate gifting across industries.</p>
+        </div>
+        <a href="our-work.html" class="btn btn-outline">View Portfolio <i class="ph ph-arrow-right"></i></a>
+      </div>
+      
+      <div class="grid grid-2 animate-on-scroll delay-1">
+        <div class="card" style="align-items: flex-start; text-align: left;">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80&w=800" alt="Fintech Kit" style="height: 350px;">
+          <h3>Global Fintech Onboarding</h3>
+          <p class="caption" style="margin-block: var(--space-3);">A unified welcome experience for 1,500 new hires across 12 international offices, handling local customs and global logistics.</p>
+        </div>
+        <div class="card" style="align-items: flex-start; text-align: left;">
+          <img src="https://images.unsplash.com/photo-1555529771-835f59fc5efe?auto=format&fit=crop&q=80&w=800" alt="Summit Swag" style="height: 350px;">
+          <h3>Annual Tech Summit</h3>
+          <p class="caption" style="margin-block: var(--space-3);">Eco-friendly, high-utility merchandise distributed to 5,000 attendees, increasing brand retention without the waste.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="section section-ink">
+      <div class="container">
+        <div style="text-align: center;" class="animate-on-scroll">
+          <span class="eyebrow">What We Do</span>
+        </div>
+        <h2 class="section-heading animate-on-scroll">Our Capabilities</h2>
+        <p class="section-subtext animate-on-scroll delay-1">Comprehensive sourcing, branding, and fulfillment.</p>
+
+        <div class="grid grid-3 animate-on-scroll delay-2">
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1505330622279-bf7d7fc918f4?auto=format&fit=crop&q=80&w=800" alt="Branded Merchandise">
+            <h3>Apparel &amp; Tech</h3>
+            <p class="caption" style="margin-block: var(--space-3);">High-fidelity logo placement on premium brands.</p>
+          </div>
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&q=80&w=800" alt="Corporate Hampers">
+            <h3>Curated Hampers</h3>
+            <p class="caption" style="margin-block: var(--space-3);">Luxury boxes perfect for milestones and holidays.</p>
+          </div>
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1583508460677-7815cdb8af77?auto=format&fit=crop&q=80&w=800" alt="Stationery">
+            <h3>Custom Stationery</h3>
+            <p class="caption" style="margin-block: var(--space-3);">Premium notebooks and desk essentials.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive: Client Testimonial Carousel -->
+    <section class="section container">
+      <div style="text-align: center;" class="animate-on-scroll">
+        <span class="eyebrow">Interactive</span>
+      </div>
+      <h2 class="section-heading animate-on-scroll">What Our Clients Say</h2>
+      <p class="section-subtext animate-on-scroll delay-1">Swipe through partner stories — or let it play. Hover to pause, use the arrows or arrow keys to browse.</p>
+
+      <div class="interactive carousel animate-on-scroll delay-2" data-carousel tabindex="0" role="region" aria-roledescription="carousel" aria-label="Client testimonials">
+        <div class="carousel-viewport">
+          <div class="carousel-track">
+            <article class="carousel-slide">
+              <span class="quote-mark">&ldquo;</span>
+              <p class="quote-text">GiftHub took an impossible 12-country onboarding rollout and made it feel routine. Every kit landed on the new hire's first day — all 1,500 of them.</p>
+              <div class="quote-author">
+                <img class="quote-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200" alt="">
+                <div>
+                  <div style="color: var(--color-primary);">Priya Raghavan</div>
+                  <p class="caption">Head of People Ops, Northwind Fintech</p>
+                </div>
+              </div>
+            </article>
+            <article class="carousel-slide">
+              <span class="quote-mark">&ldquo;</span>
+              <p class="quote-text">The digital proofs saved us three rounds of back-and-forth. Our partners genuinely keep the leather portfolios on their desks — that never happens with swag.</p>
+              <div class="quote-author">
+                <img class="quote-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200" alt="">
+                <div>
+                  <div style="color: var(--color-primary);">Marcus Bell</div>
+                  <p class="caption">Managing Partner, Halden &amp; Roe</p>
+                </div>
+              </div>
+            </article>
+            <article class="carousel-slide">
+              <span class="quote-mark">&ldquo;</span>
+              <p class="quote-text">5,000 attendees, zero leftover boxes. They pushed us toward sustainable, genuinely useful merchandise instead of the usual tote-bag filler.</p>
+              <div class="quote-author">
+                <img class="quote-avatar" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200" alt="">
+                <div>
+                  <div style="color: var(--color-primary);">Elena Duarte</div>
+                  <p class="caption">Events Director, Vertex Summit</p>
+                </div>
+              </div>
+            </article>
+            <article class="carousel-slide">
+              <span class="quote-mark">&ldquo;</span>
+              <p class="quote-text">Transparent tiered pricing meant I could budget the whole year in one sitting. The account manager flagged a cheaper foil option before I even asked.</p>
+              <div class="quote-author">
+                <img class="quote-avatar" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=200" alt="">
+                <div>
+                  <div style="color: var(--color-primary);">Tomas Lindqvist</div>
+                  <p class="caption">Procurement Lead, Aurora Labs</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-controls">
+          <div class="carousel-dots" role="tablist" aria-label="Select testimonial"></div>
+          <div class="carousel-arrows">
+            <button type="button" class="carousel-arrow" data-carousel-prev aria-label="Previous testimonial"><i class="ph ph-arrow-left"></i></button>
+            <button type="button" class="carousel-arrow" data-carousel-next aria-label="Next testimonial"><i class="ph ph-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: var(--space-2);"><i class="ph-fill ph-gift"></i> GiftHub</a>
+          <p class="caption">Premium corporate gifting and branded merchandise designed to make a lasting impression at scale.</p>
+          <div style="display:flex; gap:1rem; margin-top:1rem;">
+            <a href="#"><i class="ph-fill ph-linkedin-logo" style="font-size:1.5rem;"></i></a>
+            <a href="#"><i class="ph-fill ph-twitter-logo" style="font-size:1.5rem;"></i></a>
+            <a href="#"><i class="ph-fill ph-instagram-logo" style="font-size:1.5rem;"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="our-work.html">Our Work</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products.html">Branded Merchandise</a></li>
+            <li><a href="products.html">Corporate Hampers</a></li>
+            <li><a href="products.html">Stationery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="customization.html">Customization Guide</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 GiftHub Corporate Gifting. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

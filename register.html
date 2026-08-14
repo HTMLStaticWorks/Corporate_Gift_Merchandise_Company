@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | GiftHub Client Portal</title>
+  <meta name="description" content="Register for a GiftHub Client Dashboard account.">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <main class="auth-wrapper">
+    <div class="auth-card fade-in-up">
+      <div class="logo">
+        <i class="ph-fill ph-gift" style="color: var(--color-accent); font-size: 2rem;"></i> <span style="font-size: 1.5rem;">GiftHub</span>
+      </div>
+      <h2>Create Account</h2>
+      
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label for="company" class="form-label">Company Name *</label>
+          <input type="text" id="company" name="company" class="form-control" required>
+          <div class="error-message">Company name is required.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="name" class="form-label">Contact Name *</label>
+          <input type="text" id="name" name="name" class="form-control" required>
+          <div class="error-message">Contact name is required.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="form-label">Work Email *</label>
+          <input type="email" id="email" name="email" class="form-control" required>
+          <div class="error-message">Please enter a valid email address.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="password" class="form-label">Password *</label>
+          <input type="password" id="password" name="password" class="form-control" required minlength="8">
+          <div class="error-message">Password must be at least 8 characters.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="confirm_password" class="form-label">Confirm Password *</label>
+          <input type="password" id="confirm_password" name="confirm_password" class="form-control" required>
+          <div class="error-message">Passwords do not match.</div>
+        </div>
+
+        <div class="checkbox-wrap">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I accept the <a href="#" style="text-decoration: underline;">Terms & Conditions</a> and privacy policy.</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Register</button>
+      </form>
+
+      <div class="auth-divider">or continue with</div>
+
+      <div style="display: flex; flex-direction: column; gap: var(--space-3);">
+        <button class="btn sso-btn">
+          <i class="ph-fill ph-google-logo" style="font-size: 1.25rem;"></i> Continue with Google
+        </button>
+        <button class="btn sso-btn">
+          <i class="ph-fill ph-apple-logo" style="font-size: 1.25rem;"></i> Continue with Apple
+        </button>
+      </div>
+
+      <p class="caption" style="margin-top: var(--space-6);">
+        Already have an account? <a href="login.html" style="color: var(--color-accent); font-weight: var(--weight-bold-inline);">Login here</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

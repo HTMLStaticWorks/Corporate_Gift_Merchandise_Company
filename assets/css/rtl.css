@@ -1,0 +1,119 @@
+/* ==========================================================================
+   GiftHub - RTL Overrides
+   ========================================================================== */
+
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .section-heading,
+[dir="rtl"] .section-subtext {
+  text-align: center;
+}
+
+[dir="rtl"] .nav-drawer {
+  right: auto;
+  left: -100%;
+  box-shadow: 5px 0 30px rgba(0,0,0,0.1);
+}
+
+[dir="rtl"] .nav-drawer.open {
+  left: 0;
+  right: auto;
+}
+
+[dir="rtl"] .dashboard-sidebar {
+  border-right: none;
+  border-left: 1px solid var(--color-border);
+  right: 0;
+  left: auto;
+}
+
+[dir="rtl"] .dashboard-main {
+  margin-left: 0;
+  margin-right: 280px;
+}
+
+@media (max-width: 1024px) {
+  [dir="rtl"] .dashboard-sidebar {
+    transform: translateX(100%);
+  }
+  [dir="rtl"] .dashboard-sidebar.open {
+    transform: translateX(0);
+  }
+  [dir="rtl"] .dashboard-main {
+    margin-right: 0;
+  }
+}
+
+[dir="rtl"] .timeline {
+  padding-left: 0;
+  padding-right: var(--space-4);
+}
+
+[dir="rtl"] .timeline::before {
+  left: auto;
+  right: 7px;
+}
+
+[dir="rtl"] .timeline-dot {
+  left: auto;
+  right: calc(var(--space-4) * -1);
+}
+
+[dir="rtl"] .checkbox-wrap label {
+  text-align: right;
+}
+
+[dir="rtl"] .form-group {
+  text-align: right;
+}
+
+[dir="rtl"] .auth-divider:not(:empty)::before {
+  margin-right: 0;
+  margin-left: .25em;
+}
+
+[dir="rtl"] .auth-divider:not(:empty)::after {
+  margin-left: 0;
+  margin-right: .25em;
+}
+
+/* Interactive modules */
+[dir="rtl"] .nav-drawer {
+  border-left: none;
+  border-right: 1px solid var(--color-border);
+}
+
+[dir="rtl"] .estimator-controls,
+[dir="rtl"] .estimator-summary,
+[dir="rtl"] .carousel,
+[dir="rtl"] .config-panel {
+  text-align: right;
+}
+
+[dir="rtl"] .config-stage {
+  border-right: none;
+  border-left: 1px solid var(--color-border);
+}
+
+[dir="rtl"] .config-mark[data-position="left"] {
+  left: auto;
+  right: 12%;
+}
+
+[dir="rtl"] .config-mark[data-position="corner"] {
+  right: auto;
+  left: 10%;
+}
+
+[dir="rtl"] .btn:hover i {
+  transform: translateX(-3px);
+}
+
+@media (max-width: 900px) {
+  [dir="rtl"] .config-stage {
+    border-left: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+}

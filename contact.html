@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | GiftHub Corporate Gifting</title>
+  <meta name="description" content="Request a bulk quote or discuss your custom corporate gifting needs with GiftHub.">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <i class="ph-fill ph-gift"></i> GiftHub
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="home2.html" class="nav-link">Home 2</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="customization.html" class="nav-link">Customization</a>
+        <a href="our-work.html" class="nav-link">Our Work</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="desktop-only-toggles">
+          <button class="icon-btn rtl-toggle" aria-label="Toggle RTL"><i class="ph ph-arrows-left-right"></i></button>
+          <button class="icon-btn theme-toggle" aria-label="Toggle Dark Mode"><i class="ph ph-moon"></i></button>
+        </div>
+        <a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1.5rem;">Login</a>
+        <button class="hamburger"><i class="ph ph-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay"></div>
+  <div class="nav-drawer">
+    <!-- Same drawer content -->
+    <div class="drawer-header">
+      <a href="index.html" class="logo"><i class="ph-fill ph-gift"></i> GiftHub</a>
+      <button class="drawer-close"><i class="ph ph-x"></i></button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="home2.html" class="nav-link">Home 2</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="customization.html" class="nav-link">Customization</a>
+      <a href="our-work.html" class="nav-link">Our Work</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+    </nav>
+    <div class="drawer-actions">
+      <a href="login.html" class="btn btn-primary btn-full">Login</a>
+    </div>
+  </div>
+
+  <main style="padding-top: var(--nav-height);">
+    <section class="section container">
+      <div class="grid grid-2" style="gap: var(--space-8);">
+        
+        <!-- Contact Form (B2B specific) -->
+        <div class="animate-on-scroll">
+          <h1 style="margin-bottom: var(--space-2);">Request a Bulk Quote</h1>
+          <p class="lead" style="margin-bottom: var(--space-6);">Fill out the form below and an account manager will be in touch within 24 hours.</p>
+          
+          <!-- Formspree placeholder action -->
+          <form action="https://formspree.io/f/placeholder" method="POST" id="contact-form" novalidate>
+            <div class="grid grid-2" style="gap: var(--space-4); margin-bottom: var(--space-4);">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="first_name" class="form-label">First Name *</label>
+                <input type="text" id="first_name" name="first_name" class="form-control" required>
+                <div class="error-message">First name is required.</div>
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="last_name" class="form-label">Last Name *</label>
+                <input type="text" id="last_name" name="last_name" class="form-control" required>
+                <div class="error-message">Last name is required.</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Work Email *</label>
+              <input type="email" id="email" name="email" class="form-control" required>
+              <div class="error-message">A valid work email is required.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="company" class="form-label">Company Name *</label>
+              <input type="text" id="company" name="company" class="form-control" required>
+              <div class="error-message">Company name is required.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="quantity" class="form-label">Estimated Order Quantity *</label>
+              <select id="quantity" name="quantity" class="form-control" required>
+                <option value="">Select an option</option>
+                <option value="25-50">25 - 50</option>
+                <option value="50-100">50 - 100</option>
+                <option value="100-500">100 - 500</option>
+                <option value="500+">500+</option>
+              </select>
+              <div class="error-message">Please select an estimated quantity.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Project Details</label>
+              <textarea id="message" name="message" class="form-control" rows="5" placeholder="Tell us about the occasion, timeline, and any specific products you're interested in..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Submit Request</button>
+          </form>
+        </div>
+
+        <!-- Contact Info & Map -->
+        <div class="animate-on-scroll delay-1" style="background-color: var(--color-surface); padding: var(--space-6); border-radius: var(--radius-global); border: 1px solid var(--color-border);">
+          <h3 style="margin-bottom: var(--space-4);">Contact Information</h3>
+          
+          <ul style="display: flex; flex-direction: column; gap: var(--space-4); margin-bottom: var(--space-6);">
+            <li style="display: flex; gap: var(--space-3); align-items: flex-start;">
+              <i class="ph-fill ph-map-pin" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 2px;"></i>
+              <div>
+                <strong>Headquarters</strong>
+                <p class="caption">1200 Corporate Way, Suite 400<br>San Francisco, CA 94107</p>
+              </div>
+            </li>
+            <li style="display: flex; gap: var(--space-3); align-items: flex-start;">
+              <i class="ph-fill ph-phone" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 2px;"></i>
+              <div>
+                <strong>Phone</strong>
+                <p class="caption">+1 (800) 555-GIFT</p>
+              </div>
+            </li>
+            <li style="display: flex; gap: var(--space-3); align-items: flex-start;">
+              <i class="ph-fill ph-envelope" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 2px;"></i>
+              <div>
+                <strong>Email</strong>
+                <p class="caption">quotes@gifthub.com</p>
+              </div>
+            </li>
+          </ul>
+
+          <!-- Google Maps Placeholder -->
+          <div style="width: 100%; height: 250px; background-color: var(--color-border); border-radius: var(--radius-global); display: flex; align-items: center; justify-content: center;">
+            <!-- Real implementation would use iframe here -->
+            <span class="caption" style="color: var(--color-text-muted);"><i class="ph ph-map" style="font-size: 2rem; display: block; margin: 0 auto 0.5rem;"></i> Map Placeholder</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: var(--space-2);"><i class="ph-fill ph-gift"></i> GiftHub</a>
+          <p class="caption">Premium corporate gifting and branded merchandise designed to make a lasting impression at scale.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="our-work.html">Our Work</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products.html">Branded Merchandise</a></li>
+            <li><a href="products.html">Corporate Hampers</a></li>
+            <li><a href="products.html">Stationery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="customization.html">Customization Guide</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 GiftHub Corporate Gifting. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
