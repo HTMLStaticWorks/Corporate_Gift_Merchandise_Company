@@ -220,14 +220,6 @@ strong { font-weight: var(--weight-bold-inline); }
   margin-bottom: var(--space-3);
 }
 
-.eyebrow::before {
-  content: '';
-  width: 28px;
-  height: 1px;
-  background-color: currentColor;
-  opacity: 0.6;
-}
-
 .eyebrow-pill {
   display: inline-flex;
   align-items: center;
@@ -242,7 +234,6 @@ strong { font-weight: var(--weight-bold-inline); }
   margin-bottom: var(--space-4);
 }
 
-.eyebrow-pill::before { content: none; }
 
 /* ==========================================================================
    Global Alignments (Marketing Pages)
@@ -394,6 +385,7 @@ strong { font-weight: var(--weight-bold-inline); }
   border: 1px solid transparent;
   cursor: pointer;
   overflow: hidden;
+  white-space: nowrap;
   transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out),
               background-color 0.3s var(--ease-out), color 0.3s var(--ease-out),
               border-color 0.3s var(--ease-out);
@@ -924,18 +916,6 @@ strong { font-weight: var(--weight-bold-inline); }
   .split-head > .eyebrow {
     justify-self: center;
   }
-  /* Balance the leading rule so the eyebrow reads optically centred */
-  .split-head .eyebrow::after {
-    content: '';
-    width: 28px;
-    height: 1px;
-    background-color: currentColor;
-    opacity: 0.6;
-    flex-shrink: 0;
-  }
-  .split-head .eyebrow::before {
-    flex-shrink: 0;
-  }
 }
 
 @media (max-width: 720px) {
@@ -1133,6 +1113,35 @@ strong { font-weight: var(--weight-bold-inline); }
   z-index: 1;
 }
 
+/* Photographic backdrop for the inner-page headers. `.hero-floats` already
+   isolates its stacking context, so these negative z-indexes stay inside the
+   section: they paint over its background colour but under the float icons. */
+.hero-floats > .page-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.hero-floats > .page-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to bottom,
+    rgba(255, 255, 255, 0.66) 0%,
+    rgba(255, 255, 255, 0.74) 55%,
+    var(--color-surface) 100%);
+}
+
+[data-theme="dark"] .hero-floats > .page-hero-scrim {
+  background: linear-gradient(to bottom,
+    rgba(11, 14, 20, 0.78) 0%,
+    rgba(11, 14, 20, 0.86) 55%,
+    var(--color-surface) 100%);
+}
+
 .float-layer {
   position: absolute;
   inset: 0;
@@ -1246,6 +1255,37 @@ strong { font-weight: var(--weight-bold-inline); }
 
 .hero-content .btn-outline {
   border-color: var(--color-primary);
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Narrow phones: the CTAs stack, so give them a matching width instead of
+   letting each shrink-wrap its own label. */
+@media (max-width: 480px) {
+  .hero {
+    /* Nudge the badge clear of the fixed header on short viewports */
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-6);
+  }
+  /* Guaranteed breathing room even when the hero copy fills the viewport */
+  .hero-content .eyebrow-pill {
+    margin-top: var(--space-4);
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 320px;
+    margin-inline: auto;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
 }
 
 /* Trust strip under hero CTAs */
@@ -1656,6 +1696,10 @@ strong { font-weight: var(--weight-bold-inline); }
   gap: var(--space-4);
 }
 
+#dashboard-sidebar-toggle {
+  display: none;
+}
+
 .dashboard-layout {
   display: flex;
   min-height: 100vh;
@@ -1786,6 +1830,9 @@ strong { font-weight: var(--weight-bold-inline); }
 }
 
 @media (max-width: 1024px) {
+  #dashboard-sidebar-toggle {
+    display: flex;
+  }
   .dashboard-sidebar {
     transform: translateX(-100%);
     z-index: 999;
