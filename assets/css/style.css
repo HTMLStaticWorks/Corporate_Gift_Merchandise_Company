@@ -12,20 +12,20 @@
   /* Colors - Light Theme (Default) */
   --color-primary: #10151F; /* Deep Ink */
   --color-secondary: #F3F4F6; /* Light Gray */
-  --color-accent: #C9663C; /* Warm Terracotta */
-  --color-accent-soft: rgba(201, 102, 60, 0.10);
-  --color-accent-strong: #A94F2B;
+  --color-accent: #B4552E; /* Warm Terracotta */
+  --color-accent-soft: rgba(180, 85, 46, 0.14);
+  --color-accent-strong: #8F3F1F;
   --color-background: #FFFFFF;
-  --color-surface: #FAF8F6;
-  --color-surface-2: #F3EFEB;
-  --color-text-main: #23282F;
-  --color-text-muted: #6B7280;
-  --color-border: #E8E3DD;
+  --color-surface: #F7F4F1;
+  --color-surface-2: #EDE7E0;
+  --color-text-main: #171B22;
+  --color-text-muted: #4E5661;
+  --color-border: #D5CEC5;
   --color-error: #EF4444;
   --color-success: #10B981;
 
   /* Premium Gradients */
-  --gradient-accent: linear-gradient(135deg, #DE8055 0%, #C9663C 55%, #A94F2B 100%);
+  --gradient-accent: linear-gradient(135deg, #C96A3E 0%, #B4552E 55%, #8F3F1F 100%);
   --gradient-ink: linear-gradient(160deg, #171D29 0%, #10151F 60%, #0B0F17 100%);
   --gradient-sheen: linear-gradient(120deg, rgba(255,255,255,0) 20%, rgba(255,255,255,0.35) 50%, rgba(255,255,255,0) 80%);
   --gradient-hairline: linear-gradient(90deg, transparent, var(--color-border), transparent);
@@ -73,10 +73,10 @@
   --radius-global: 16px;
   --radius-lg: 26px;
   --radius-pill: 999px;
-  --shadow-sm: 0 1px 2px rgba(16, 21, 31, 0.04), 0 2px 8px rgba(16, 21, 31, 0.04);
-  --shadow-global: 0 1px 2px rgba(16, 21, 31, 0.04), 0 12px 32px -12px rgba(16, 21, 31, 0.14);
-  --shadow-lg: 0 2px 4px rgba(16, 21, 31, 0.04), 0 28px 60px -20px rgba(16, 21, 31, 0.22);
-  --shadow-accent: 0 10px 30px -12px rgba(201, 102, 60, 0.55);
+  --shadow-sm: 0 1px 2px rgba(16, 21, 31, 0.07), 0 2px 8px rgba(16, 21, 31, 0.07);
+  --shadow-global: 0 1px 2px rgba(16, 21, 31, 0.07), 0 12px 32px -12px rgba(16, 21, 31, 0.20);
+  --shadow-lg: 0 2px 4px rgba(16, 21, 31, 0.07), 0 28px 60px -20px rgba(16, 21, 31, 0.28);
+  --shadow-accent: 0 10px 30px -12px rgba(180, 85, 46, 0.55);
 
   /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -227,7 +227,7 @@ strong { font-weight: var(--weight-bold-inline); }
   padding: 0.4rem 0.9rem;
   border-radius: var(--radius-pill);
   background-color: var(--color-accent-soft);
-  border: 1px solid rgba(201, 102, 60, 0.22);
+  border: 1px solid rgba(180, 85, 46, 0.32);
   color: var(--color-accent);
   font-size: var(--size-caption);
   letter-spacing: 0.04em;
@@ -287,7 +287,7 @@ strong { font-weight: var(--weight-bold-inline); }
 .card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lg);
-  border-color: rgba(201, 102, 60, 0.35);
+  border-color: rgba(180, 85, 46, 0.45);
 }
 
 .card:hover::after { transform: scaleX(1); }
@@ -417,7 +417,7 @@ strong { font-weight: var(--weight-bold-inline); }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 38px -14px rgba(201, 102, 60, 0.7);
+  box-shadow: 0 16px 38px -14px rgba(180, 85, 46, 0.7);
 }
 
 .btn-outline {
@@ -585,7 +585,7 @@ strong { font-weight: var(--weight-bold-inline); }
 /* Single source of truth for the brand mark size — every logo slot (header,
    drawer, footer, dashboard nav, auth cards) renders at this height. */
 .logo-img {
-  height: 38px;
+  height: 44px;
   width: auto;
   display: block;
   flex-shrink: 0;
@@ -593,7 +593,7 @@ strong { font-weight: var(--weight-bold-inline); }
 
 @media (max-width: 480px) {
   .logo-img {
-    height: 32px;
+    height: 37px;
   }
 }
 
@@ -973,8 +973,8 @@ strong { font-weight: var(--weight-bold-inline); }
   position: relative;
   background-color: var(--color-surface);
   border-top: 1px solid var(--color-border);
-  padding-top: var(--space-16);
-  padding-bottom: var(--space-6);
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-5);
 }
 
 .footer::before {
@@ -991,7 +991,7 @@ strong { font-weight: var(--weight-bold-inline); }
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1fr;
   gap: var(--space-6);
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-6);
 }
 
 .footer-col {
@@ -1027,7 +1027,7 @@ strong { font-weight: var(--weight-bold-inline); }
 
 .footer-bottom {
   text-align: center;
-  padding-top: var(--space-6);
+  padding-top: var(--space-4);
   border-top: 1px solid var(--color-border);
   color: var(--color-text-muted);
   font-size: var(--size-caption);
@@ -1224,7 +1224,7 @@ strong { font-weight: var(--weight-bold-inline); }
   top: 0; left: 0; width: 100%; height: 100%;
   background:
     radial-gradient(circle at center, rgba(201, 102, 60, 0.06) 0%, transparent 70%),
-    linear-gradient(to bottom, rgba(255,255,255,0.5) 0%, var(--color-background) 100%);
+    linear-gradient(to bottom, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.40) 55%, var(--color-background) 100%);
   z-index: -1;
 }
 
@@ -1319,7 +1319,7 @@ strong { font-weight: var(--weight-bold-inline); }
 }
 
 .logo-bar-container i {
-  opacity: 0.45;
+  opacity: 0.62;
   transition: opacity 0.3s var(--ease-out), color 0.3s var(--ease-out), transform 0.3s var(--ease-out);
   cursor: pointer;
 }
@@ -2029,7 +2029,7 @@ strong { font-weight: var(--weight-bold-inline); }
 }
 
 .msg-item:hover {
-  border-color: rgba(201, 102, 60, 0.4);
+  border-color: rgba(180, 85, 46, 0.5);
   transform: translateY(-2px);
   box-shadow: var(--shadow-sm);
 }
@@ -2891,4 +2891,27 @@ strong { font-weight: var(--weight-bold-inline); }
 [dir="rtl"] .back-to-top-btn {
   right: auto;
   left: var(--space-6);
+}
+
+/* Hero lead: dark ink over the pale light-mode hero, white in dark mode.
+   A faint halo keeps it readable where the photo is busy. */
+.hero .hero-content .lead {
+  color: #10151F;
+  font-weight: 520;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.95),
+    0 0 22px rgba(255, 255, 255, 0.8),
+    0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="dark"] .hero .hero-content .lead {
+  color: #FFFFFF;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* Dashboard view headings: app-scale, not marketing-scale. */
+.dashboard-main .dashboard-header h1 {
+  font-size: var(--size-h3);
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
