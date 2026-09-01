@@ -1089,6 +1089,13 @@ strong { font-weight: var(--weight-bold-inline); }
   z-index: -2;
   transform: scale(1.06);
   animation: heroPan 24s ease-in-out infinite alternate;
+  /* The photo itself carries the contrast - no overlay layer between it and
+     the copy. Light mode needs the heavier hand; dark mode is already dim. */
+  filter: brightness(0.58) contrast(1.06) saturate(1.08);
+}
+
+[data-theme="dark"] .hero-bg {
+  filter: brightness(0.72) contrast(1.04) saturate(1.05);
 }
 
 @keyframes heroPan {
@@ -1224,7 +1231,7 @@ strong { font-weight: var(--weight-bold-inline); }
   top: 0; left: 0; width: 100%; height: 100%;
   background:
     radial-gradient(circle at center, rgba(201, 102, 60, 0.06) 0%, transparent 70%),
-    linear-gradient(to bottom, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.40) 55%, var(--color-background) 100%);
+    linear-gradient(to bottom, transparent 0%, transparent 80%, var(--color-background) 100%);
   z-index: -1;
 }
 
@@ -2893,20 +2900,15 @@ strong { font-weight: var(--weight-bold-inline); }
   left: var(--space-6);
 }
 
-/* Hero lead: dark ink over the pale light-mode hero, white in dark mode.
-   A faint halo keeps it readable where the photo is busy. */
-.hero .hero-content .lead {
-  color: #10151F;
-  font-weight: 520;
-  text-shadow:
-    0 0 10px rgba(255, 255, 255, 0.95),
-    0 0 22px rgba(255, 255, 255, 0.8),
-    0 1px 2px rgba(255, 255, 255, 0.9);
+/* The hero copy sits on the darkened photo, so it is white in both themes. */
+.hero .hero-content h1,
+.hero .hero-content .lead,
+.hero .hero-meta-value {
+  color: #FFFFFF;
 }
 
-[data-theme="dark"] .hero .hero-content .lead {
-  color: #FFFFFF;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+.hero .hero-content .lead {
+  font-weight: 480;
 }
 
 /* Dashboard view headings: app-scale, not marketing-scale. */
@@ -2914,4 +2916,35 @@ strong { font-weight: var(--weight-bold-inline); }
   font-size: var(--size-h3);
   font-weight: 600;
   letter-spacing: -0.02em;
+}
+
+/* Stats, captions and the eyebrow pill read against the darkened photo in
+   both themes - no halos, no scrim, just solid colours. */
+.hero .hero-meta .caption,
+.hero .hero-meta span {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.hero .hero-content .eyebrow-pill {
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.42);
+  color: #FFFFFF;
+}
+
+.hero .hero-content .eyebrow-pill i {
+  color: #E8A183;
+}
+
+.hero .hero-meta {
+  border-top-color: rgba(255, 255, 255, 0.28);
+}
+
+.hero .hero-content .btn-outline {
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.hero .hero-content .btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  border-color: #FFFFFF;
 }
